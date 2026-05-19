@@ -104,7 +104,8 @@ def get_system_prompt():
 
 @app.route("/")
 def index():
-    return render_template("index.html")
+    return open("index.html").read()
+
 
 @app.route("/api/tasks", methods=["GET"])
 def get_tasks():
